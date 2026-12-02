@@ -1,0 +1,54 @@
+{
+	"name": "n8n-nodes-metisnote",
+	"version": "0.1.0",
+	"description": "Metis notes in n8n: search and read pages, add pages, and find, add, change or delete database rows. A trigger starts workflows when pages or rows change.",
+	"license": "MIT",
+	"homepage": "https://app.metisnote.com/guide/integrations.html",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/akabadrx/n8n-nodes-metisnote.git"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"metis",
+		"notes"
+	],
+	"author": {
+		"name": "Metis",
+		"email": "support@metisnote.com"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test test/*.test.js",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/MetisApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Metis/Metis.node.js",
+			"dist/nodes/MetisTrigger/MetisTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "0.58.8",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

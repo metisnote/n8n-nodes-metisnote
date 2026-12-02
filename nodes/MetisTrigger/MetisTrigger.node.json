@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-metisnote.metisTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://app.metisnote.com/guide/integrations.html" }],
+		"primaryDocumentation": [{ "url": "https://app.metisnote.com/guide/integrations.html" }]
+	}
+}
