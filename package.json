@@ -6,7 +6,7 @@
 	"homepage": "https://app.metisnote.com/guide/integrations.html",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/akabadrx/n8n-nodes-metisnote.git"
+		"url": "git+https://github.com/metisnote/n8n-nodes-metisnote.git"
 	},
 	"keywords": [
 		"n8n-community-node-package",
