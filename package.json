@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-metisnote",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Metis notes in n8n: search and read pages, add pages, and find, add, change or delete database rows. A trigger starts workflows when pages or rows change.",
 	"license": "MIT",
 	"homepage": "https://app.metisnote.com/guide/integrations.html",
